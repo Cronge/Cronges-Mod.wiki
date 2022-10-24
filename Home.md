@@ -1,1 +1,1 @@
-Welcome to the Cronges-Mod wiki!
+Welcome to the Cronge's Mod wiki!
