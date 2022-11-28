@@ -1,1 +1,1 @@
-Copyright 2022 @ Cronge
+Copyright © 2022 Cronge
