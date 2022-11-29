@@ -1,6 +1,8 @@
 # Items 
+- **Ruby-related**
+    - Ruby Gem
 - **Weapons**
-   - Dummy Sword
+   - Dummy Sword 
 
 - **Other**
    - Eight Ball
