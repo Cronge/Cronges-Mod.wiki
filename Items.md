@@ -1,10 +1,10 @@
 # Items 
-- **Ruby-related**
+**Ruby-related**
     - Ruby Gemstone
     - Raw Ruby Gemstone
-- **Weapons**
+**Weapons**
    - Dummy Sword 
 
-- **Other**
+**Other**
    - Eight Ball
    - Tooltip Stick
