@@ -1,4 +1,3 @@
-# Items 
 **Ruby-related**
    - Ruby Gemstone
    - Raw Ruby Gemstone
