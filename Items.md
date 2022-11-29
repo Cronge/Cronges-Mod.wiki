@@ -1,6 +1,7 @@
 # Items 
 - **Ruby-related**
-    - Ruby Gem
+    - Ruby Gemstone
+    - Raw Ruby Gemstone
 - **Weapons**
    - Dummy Sword 
 
