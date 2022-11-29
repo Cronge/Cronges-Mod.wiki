@@ -1,7 +1,7 @@
 # Items 
-**Weapons**
-- Dummmy Sword
+- **Weapons**
+   - Dummmy Sword
 
-**Other**
-- Eight Ball
-- Tooltip Stick
+- **Other**
+   - Eight Ball
+   - Tooltip Stick
