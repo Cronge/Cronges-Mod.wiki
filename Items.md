@@ -1,6 +1,6 @@
 # Items 
 - **Weapons**
-   - Dummmy Sword
+   - Dummy Sword
 
 - **Other**
    - Eight Ball
